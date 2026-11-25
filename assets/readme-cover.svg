@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">MyQr identity artwork</title>
+  <desc id="desc">A link shaped into a QR inspired mark, in warm black, bone and vermilion.</desc>
+  <rect width="1200" height="480" fill="#0b0b0a"/>
+  <path d="M64 94H1136M64 410H1136" stroke="#3a3935" stroke-width="1"/>
+  <text x="68" y="67" fill="#edebe4" font-family="monospace" font-size="13" letter-spacing="3">MYQR  /  LINK TO MARK</text>
+  <circle cx="1088" cy="62" r="5" fill="#ff5227"/>
+  <text x="1104" y="67" fill="#89877f" font-family="monospace" font-size="11" letter-spacing="2">LOCAL</text>
+  <text x="68" y="214" fill="#edebe4" font-family="Arial, sans-serif" font-size="83" font-weight="600" letter-spacing="-5">Make a link</text>
+  <text x="68" y="310" fill="#ff5227" font-family="Georgia, serif" font-size="104" font-style="italic" letter-spacing="-5">scan.</text>
+  <text x="74" y="366" fill="#aaa89f" font-family="monospace" font-size="12" letter-spacing="2">SHAPE THE SIGNAL. KEEP IT YOURS.</text>
+  <text x="816" y="126" fill="#89877f" font-family="monospace" font-size="10" letter-spacing="2">IDENTITY ARTWORK</text>
+  <rect x="812" y="143" width="314" height="248" fill="#edebe4"/>
+  <g fill="#0b0b0a">
+    <path d="M834 165h70v70h-70z M850 181v38h38v-38z M860 191h18v18h-18z"/>
+    <path d="M1034 165h70v70h-70z M1050 181v38h38v-38z M1060 191h18v18h-18z"/>
+    <path d="M834 299h70v70h-70z M850 315v38h38v-38z M860 325h18v18h-18z"/>
+    <path d="M922 164h12v12h-12z M946 164h12v12h-12z M970 164h12v12h-12z M994 164h12v12h-12z M1018 164h12v12h-12z"/>
+    <path d="M922 188h12v12h-12z M958 188h12v12h-12z M994 188h12v12h-12z"/>
+    <path d="M922 212h12v12h-12z M946 212h12v12h-12z M982 212h12v12h-12z M1018 212h12v12h-12z"/>
+    <path d="M922 236h12v12h-12z M958 236h12v12h-12z M994 236h12v12h-12z M1018 236h12v12h-12z"/>
+    <path d="M922 260h12v12h-12z M946 260h12v12h-12z M970 260h12v12h-12z M1006 260h12v12h-12z M1030 260h12v12h-12z M1054 260h12v12h-12z"/>
+    <path d="M922 284h12v12h-12z M958 284h12v12h-12z M994 284h12v12h-12z M1018 284h12v12h-12z"/>
+    <path d="M922 308h12v12h-12z M946 308h12v12h-12z M982 308h12v12h-12z M1018 308h12v12h-12z"/>
+    <path d="M922 332h12v12h-12z M958 332h12v12h-12z M994 332h12v12h-12z M1018 332h12v12h-12z"/>
+    <path d="M922 356h12v12h-12z M946 356h12v12h-12z M970 356h12v12h-12z M994 356h12v12h-12z M1018 356h12v12h-12z"/>
+  </g>
+  <rect x="970" y="284" width="42" height="42" rx="2" fill="#ff5227"/>
+  <path d="M982 305h18m-7-7 7 7-7 7" fill="none" stroke="#0b0b0a" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

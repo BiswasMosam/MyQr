@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0a">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="MyQr">
+  <meta name="description" content="Create a custom QR code from a link. Change colors and shapes, add a center sticker or image style, then download PNG or SVG in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MyQr">
+  <meta property="og:title" content="MyQr | Custom QR Code Maker">
+  <meta property="og:description" content="Create a custom QR code from a link. Change colors and shapes, add a center sticker or image style, then download PNG or SVG in your browser.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MyQr | Custom QR Code Maker">
+  <meta name="twitter:description" content="Create a custom QR code from a link. Change colors and shapes, add a center sticker or image style, then download PNG or SVG in your browser.">
+  <title>MyQr | Custom QR Code Maker</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <aside class="rail" aria-label="MyQr">
+    <a class="brand" href="./" aria-label="MyQr home">M<span>Q</span></a>
+    <span class="rail-name">LINK TO MARK</span>
+    <span class="rail-status"><i aria-hidden="true"></i> LOCAL</span>
+  </aside>
+
+  <main class="workspace">
+    <header class="page-heading">
+      <div>
+        <p class="eyebrow">A link, made visible</p>
+        <h1>Make it <em>scan.</em></h1>
+      </div>
+      <p class="privacy-note"><span aria-hidden="true">◉</span> Your link stays in this browser</p>
+    </header>
+
+    <section class="builder" aria-label="QR code builder">
+      <div class="controls">
+        <label class="field-label" for="linkInput"><span>01</span> Destination link</label>
+        <div class="link-field">
+          <input id="linkInput" type="url" inputmode="url" autocomplete="url" spellcheck="false" value="https://example.com" aria-describedby="linkError">
+          <button id="clearLink" class="clear-button" type="button" aria-label="Clear link">×</button>
+        </div>
+        <p id="linkError" class="field-error" aria-live="polite"></p>
+
+        <div class="control-section">
+          <div class="section-heading"><span class="field-label"><span>02</span> Modules</span><span class="section-value" id="moduleValue">Square</span></div>
+          <div class="choice-row" role="group" aria-label="Module shape">
+            <button class="choice is-selected" type="button" data-module="square" aria-pressed="true"><span class="shape-icon square-icon"></span> Square</button>
+            <button class="choice" type="button" data-module="dot" aria-pressed="false"><span class="shape-icon dot-icon"></span> Circle</button>
+          </div>
+        </div>
+
+        <div class="control-section">
+          <div class="section-heading"><span class="field-label"><span>03</span> Finder eyes</span><span class="section-value" id="eyeValue">Square</span></div>
+          <div class="choice-row" role="group" aria-label="Finder eye shape">
+            <button class="choice is-selected" type="button" data-eye="square" aria-pressed="true"><span class="shape-icon eye-square-icon"></span> Square</button>
+            <button class="choice" type="button" data-eye="round" aria-pressed="false"><span class="shape-icon eye-round-icon"></span> Round</button>
+          </div>
+        </div>
+
+        <div class="control-section">
+          <span class="field-label"><span>04</span> Ink and paper</span>
+          <div class="color-row">
+            <label class="color-control"><span>Ink</span><input id="inkColor" type="color" value="#0b0b0a" aria-label="Ink color"></label>
+            <button id="swapColors" type="button" class="swap-button" aria-label="Swap ink and paper colors">↔</button>
+            <label class="color-control"><span>Paper</span><input id="paperColor" type="color" value="#edebe4" aria-label="Paper color"></label>
+          </div>
+        </div>
+
+        <div class="control-section sticker-section">
+          <div class="section-heading"><span class="field-label"><span>05</span> Image style</span><button id="removeSticker" type="button" class="text-button" hidden>Remove image</button></div>
+          <div class="choice-row image-mode-row" role="group" aria-label="Image style">
+            <button class="choice is-selected" type="button" data-image-mode="sticker" aria-pressed="true">Center sticker</button>
+            <button class="choice" type="button" data-image-mode="art" aria-pressed="false">Image QR</button>
+          </div>
+          <div class="image-strength" id="imageStrengthControl" hidden>
+            <div class="strength-heading"><label for="imageStrength">Image strength</label><output id="imageStrengthValue" for="imageStrength">35%</output></div>
+            <input id="imageStrength" type="range" min="0" max="50" step="1" value="35" aria-label="Image strength">
+          </div>
+          <label class="sticker-drop" for="stickerInput">
+            <span class="sticker-preview" id="stickerPreview" aria-hidden="true">+</span>
+            <span><strong id="stickerName">Add an image</strong><small id="imageHelp">PNG, JPG or WebP</small></span>
+            <span class="sticker-arrow" aria-hidden="true">↗</span>
+          </label>
+          <input id="stickerInput" class="visually-hidden" type="file" accept="image/png,image/jpeg,image/webp">
+        </div>
+
+        <div class="control-section size-section">
+          <label class="field-label" for="sizeInput"><span>06</span> Export size</label>
+          <div class="select-wrap"><select id="sizeInput"><option value="512">512 px</option><option value="1024" selected>1024 px</option><option value="2048">2048 px</option></select><span aria-hidden="true">⌄</span></div>
+        </div>
+      </div>
+
+      <section class="preview-panel" aria-label="QR code preview">
+        <div class="preview-topline"><span>LIVE PREVIEW</span><span id="previewSize">1024 × 1024</span></div>
+        <div class="qr-stage" id="qrStage">
+          <svg id="qrPreview" role="img" aria-label="QR code for https://example.com" viewBox="0 0 33 33" shape-rendering="geometricPrecision"></svg>
+        </div>
+        <div class="preview-caption"><span class="caption-mark" aria-hidden="true">↗</span><span id="previewDestination">example.com</span><span id="qrVersion" class="version-label">VERSION 1</span></div>
+        <div class="download-actions">
+          <button id="downloadPng" class="download-button" type="button"><span>Download PNG</span><span aria-hidden="true">↓</span></button>
+          <button id="downloadSvg" class="svg-button" type="button">SVG</button>
+        </div>
+        <p class="scan-note" id="scanNote" aria-live="polite">High error correction is on for sticker support.</p>
+      </section>
+    </section>
+
+    <footer class="page-footer"><span>MYQR <b>·</b> 01</span><span>MADE FOR THE REAL WORLD</span></footer>
+  </main>
+
+  <script src="src/vendor/qrcodegen.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
