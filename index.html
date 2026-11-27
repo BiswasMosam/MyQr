@@ -62,9 +62,9 @@
         <div class="control-section">
           <span class="field-label"><span>04</span> Ink and paper</span>
           <div class="color-row">
-            <label class="color-control"><span>Ink</span><input id="inkColor" type="color" value="#0b0b0a" aria-label="Ink color"></label>
+            <label class="color-control"><span>Ink</span><input id="inkColor" type="color" value="#0b0b0a" aria-label="Ink color"><code id="inkHex">#0B0B0A</code></label>
             <button id="swapColors" type="button" class="swap-button" aria-label="Swap ink and paper colors">↔</button>
-            <label class="color-control"><span>Paper</span><input id="paperColor" type="color" value="#edebe4" aria-label="Paper color"></label>
+            <label class="color-control"><span>Paper</span><input id="paperColor" type="color" value="#edebe4" aria-label="Paper color"><code id="paperHex">#EDEBE4</code></label>
           </div>
         </div>
 
@@ -75,10 +75,10 @@
             <button class="choice" type="button" data-image-mode="art" aria-pressed="false">Image QR</button>
           </div>
           <div class="image-strength" id="imageStrengthControl" hidden>
-            <div class="strength-heading"><label for="imageStrength">Image strength</label><output id="imageStrengthValue" for="imageStrength">35%</output></div>
-            <input id="imageStrength" type="range" min="0" max="50" step="1" value="35" aria-label="Image strength">
+            <div class="strength-heading"><label for="imageStrength">Image strength</label><output id="imageStrengthValue" for="imageStrength">60%</output></div>
+            <input id="imageStrength" type="range" min="0" max="100" step="1" value="60" aria-label="Image strength">
           </div>
-          <label class="sticker-drop" for="stickerInput">
+          <label class="sticker-drop" id="stickerDrop" for="stickerInput">
             <span class="sticker-preview" id="stickerPreview" aria-hidden="true">+</span>
             <span><strong id="stickerName">Add an image</strong><small id="imageHelp">PNG, JPG or WebP</small></span>
             <span class="sticker-arrow" aria-hidden="true">↗</span>
